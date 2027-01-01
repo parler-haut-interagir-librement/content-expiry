@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=bac0a51d63e5fa5a71d41a56cf2bcc658af4c101fcf13d107cd8cdbe2eb74491 -->
+<!-- phil-dev source-sha256=ef28397e5629548500720b78f720ab6effc7f0847e7846ca7d8427db5592964c -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/content-expiry` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2027-01-01
+
+### Modifié
+
+- Accepte `phil/ddd-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.5 et 0.6.
+- Les dépendances de développement acceptent `phil/audit-bundle` 0.5, la version mineure qu'ouvre sa branche
+  principale, en plus de la 0.4.
+
+### Sécurité
+
+- Exige `phil/content-bundle` 0.7.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.0-alpha - 2026-12-29
 
